@@ -27,7 +27,7 @@ $seo = $job;
 
 <head>
     <meta charset="utf-8">
-    <title>Aviation Services Nepal Pvt.Ltd.</title>
+    <title>Cafedeprovence</title>
     <meta name="description" content="Aviation Hub Nepal offers expert aviation education consulting, pilot training guidance, and global aviation study abroad services." />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="keywords" content="{{ $seo->meta_keywords ?? '' }}">
